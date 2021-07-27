@@ -1,6 +1,7 @@
 # JAVASCRIPT <br/>
 [The-JavaScript-Beginner-s-Handbook-2020-Edition](https://www.freecodecamp.org/news/the-complete-javascript-handbook-f26b2c71719c/#alittlebitofhistory)
 
+# Bu döküman ilgili kaynaktan Türkçeye tarafımca çevrilerek repository haline getirilmiştir. Lütfen hatalı veya eksik gördüğünüz yerler için PR veya Issue gönderiniz.
 
 ![js](https://user-images.githubusercontent.com/51059267/85326923-bb80c180-b4d6-11ea-814d-a6cafdd4a6b7.png)
 
